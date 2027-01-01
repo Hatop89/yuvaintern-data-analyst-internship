@@ -1,0 +1,5 @@
+cluster,patients,avg_frequency,median_recency,total_revenue,avg_value,avg_bill,admission_rate,avg_los,readmission_rate,chronic_share,lab_share,growth,avg_age,dept_diversity,patient_share,revenue_share,bed_day_share,segment_name
+0,3390,7.108,98.0,45860797.725,13528.259,2008.643,0.023,0.503,0.002,0.265,0.217,1.257,36.618,3.694,0.4238,0.0812,0.0715,Loyal Family Regulars
+1,2089,15.184,45.0,126020919.78,60325.955,4178.647,0.106,3.829,0.125,0.784,0.225,1.134,55.901,4.649,0.2611,0.2232,0.5594,Chronic Care Regulars
+2,1761,2.191,257.0,5756189.728,3268.705,1498.361,0.011,0.09,0.001,0.152,0.218,1.251,34.116,1.642,0.2201,0.0102,0.006,Dormant Occasionals
+3,760,5.922,126.0,386959065.822,509156.666,86503.201,0.504,4.418,0.263,0.604,0.186,1.264,54.666,3.374,0.095,0.6854,0.3631,High-Acuity Inpatients

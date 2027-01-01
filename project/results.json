@@ -1,0 +1,199 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "audit": {
+    "raw_rows": 64550,
+    "exact_duplicates_removed": 374,
+    "invalid_dates_removed": 0,
+    "age_as_dob_fixed": 4475,
+    "implausible_ages_set_missing": 0,
+    "diagnosis_variants_mapped": 63531,
+    "diagnosis_unmapped_or_missing": 645,
+    "gst_double_corrected": 5736,
+    "revenue_overstatement_removed_inr": 9975413.45,
+    "clean_rows": 64176
+  },
+  "patients": 8000,
+  "visits_clean": 64176,
+  "hospitals": [
+    "HYD-Central",
+    "HYD-North",
+    "HYD-East",
+    "HYD-West"
+  ],
+  "total_net_revenue_inr": 564596973.05,
+  "scan": [
+    {
+      "k": 2,
+      "inertia": 75878.1159,
+      "silhouette": 0.2695,
+      "min_segment_share": 0.3889
+    },
+    {
+      "k": 3,
+      "inertia": 65206.1894,
+      "silhouette": 0.2364,
+      "min_segment_share": 0.0969
+    },
+    {
+      "k": 4,
+      "inertia": 57249.6324,
+      "silhouette": 0.1965,
+      "min_segment_share": 0.095
+    },
+    {
+      "k": 5,
+      "inertia": 53111.0067,
+      "silhouette": 0.1981,
+      "min_segment_share": 0.0468
+    },
+    {
+      "k": 6,
+      "inertia": 49157.0306,
+      "silhouette": 0.1979,
+      "min_segment_share": 0.0468
+    },
+    {
+      "k": 7,
+      "inertia": 45977.8806,
+      "silhouette": 0.182,
+      "min_segment_share": 0.0458
+    },
+    {
+      "k": 8,
+      "inertia": 43032.5315,
+      "silhouette": 0.1859,
+      "min_segment_share": 0.0468
+    }
+  ],
+  "chosen_k": 4,
+  "silhouette_chosen": 0.19651244908188611,
+  "segments": [
+    {
+      "cluster": 0,
+      "patients": 3390,
+      "avg_frequency": 7.108,
+      "median_recency": 98.0,
+      "total_revenue": 45860797.725,
+      "avg_value": 13528.259,
+      "avg_bill": 2008.643,
+      "admission_rate": 0.023,
+      "avg_los": 0.503,
+      "readmission_rate": 0.002,
+      "chronic_share": 0.265,
+      "lab_share": 0.217,
+      "growth": 1.257,
+      "avg_age": 36.618,
+      "dept_diversity": 3.694,
+      "patient_share": 0.4238,
+      "revenue_share": 0.0812,
+      "bed_day_share": 0.0715,
+      "segment_name": "Loyal Family Regulars"
+    },
+    {
+      "cluster": 1,
+      "patients": 2089,
+      "avg_frequency": 15.184,
+      "median_recency": 45.0,
+      "total_revenue": 126020919.78,
+      "avg_value": 60325.955,
+      "avg_bill": 4178.647,
+      "admission_rate": 0.106,
+      "avg_los": 3.829,
+      "readmission_rate": 0.125,
+      "chronic_share": 0.784,
+      "lab_share": 0.225,
+      "growth": 1.134,
+      "avg_age": 55.901,
+      "dept_diversity": 4.649,
+      "patient_share": 0.2611,
+      "revenue_share": 0.2232,
+      "bed_day_share": 0.5594,
+      "segment_name": "Chronic Care Regulars"
+    },
+    {
+      "cluster": 2,
+      "patients": 1761,
+      "avg_frequency": 2.191,
+      "median_recency": 257.0,
+      "total_revenue": 5756189.728,
+      "avg_value": 3268.705,
+      "avg_bill": 1498.361,
+      "admission_rate": 0.011,
+      "avg_los": 0.09,
+      "readmission_rate": 0.001,
+      "chronic_share": 0.152,
+      "lab_share": 0.218,
+      "growth": 1.251,
+      "avg_age": 34.116,
+      "dept_diversity": 1.642,
+      "patient_share": 0.2201,
+      "revenue_share": 0.0102,
+      "bed_day_share": 0.006,
+      "segment_name": "Dormant Occasionals"
+    },
+    {
+      "cluster": 3,
+      "patients": 760,
+      "avg_frequency": 5.922,
+      "median_recency": 126.0,
+      "total_revenue": 386959065.822,
+      "avg_value": 509156.666,
+      "avg_bill": 86503.201,
+      "admission_rate": 0.504,
+      "avg_los": 4.418,
+      "readmission_rate": 0.263,
+      "chronic_share": 0.604,
+      "lab_share": 0.186,
+      "growth": 1.264,
+      "avg_age": 54.666,
+      "dept_diversity": 3.374,
+      "patient_share": 0.095,
+      "revenue_share": 0.6854,
+      "bed_day_share": 0.3631,
+      "segment_name": "High-Acuity Inpatients"
+    }
+  ],
+  "rfm_sizes": {
+    "Dormant": 0.2666,
+    "Loyal regulars": 0.2248,
+    "Core": 0.2021,
+    "Champions": 0.1645,
+    "New / occasional": 0.0961,
+    "At-risk high value": 0.0459
+  },
+  "migration_stability": 0.598,
+  "patients_both_periods": 6757,
+  "feature_medians": {
+    "frequency": 7.0,
+    "recency_days": 113.0,
+    "total_value_inr": 15202.866,
+    "avg_bill_inr": 2069.929,
+    "admission_rate": 0.0,
+    "lab_share": 0.2,
+    "avg_los": 0.0,
+    "readmission_rate": 0.0,
+    "dept_diversity": 4.0,
+    "chronic_share": 0.333,
+    "growth_ratio": 1.0,
+    "seasonality_peak_share": 0.333,
+    "age_years": 42.0
+  },
+  "diagnosis_mix": {
+    "Diabetes": 0.2176,
+    "Hypertension": 0.1859,
+    "Fever": 0.1058,
+    "Gastro": 0.0906,
+    "Orthopaedic": 0.0885,
+    "Respiratory": 0.0881,
+    "Other": 0.0798,
+    "Preventive": 0.0692,
+    "Cardiac": 0.0639,
+    "Paediatric": 0.0107
+  },
+  "visit_type_mix": {
+    "OPD": 0.6854,
+    "Lab": 0.2203,
+    "Admission": 0.0944
+  }
+}

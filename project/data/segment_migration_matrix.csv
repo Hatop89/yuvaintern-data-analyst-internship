@@ -1,0 +1,5 @@
+period1,Chronic Care Regulars,Dormant Occasionals,High-Acuity Inpatients,Loyal Family Regulars
+Chronic Care Regulars,0.614,0.03,0.05,0.306
+Dormant Occasionals,0.016,0.642,0.039,0.303
+High-Acuity Inpatients,0.054,0.138,0.65,0.158
+Loyal Family Regulars,0.121,0.316,0.033,0.529
