@@ -1,0 +1,519 @@
+{
+  "dataset": "Titanic (seaborn load_dataset)",
+  "rows": 891,
+  "columns": [
+    "survived",
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked",
+    "class",
+    "who",
+    "adult_male",
+    "deck",
+    "embark_town",
+    "alive",
+    "alone"
+  ],
+  "overall_survival_rate": 0.3838383838383838,
+  "survivors": 342,
+  "deaths": 549,
+  "missing": {
+    "survived": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "pclass": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "sex": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "age": {
+      "count": 177,
+      "pct": 19.865319865319865
+    },
+    "sibsp": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "parch": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "fare": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "embarked": {
+      "count": 2,
+      "pct": 0.22446689113355783
+    },
+    "class": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "who": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "adult_male": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "deck": {
+      "count": 688,
+      "pct": 77.21661054994388
+    },
+    "embark_town": {
+      "count": 2,
+      "pct": 0.22446689113355783
+    },
+    "alive": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "alone": {
+      "count": 0,
+      "pct": 0.0
+    }
+  },
+  "duplicate_feature_rows": 107,
+  "dtypes": {
+    "survived": "int64",
+    "pclass": "int64",
+    "sex": "object",
+    "age": "float64",
+    "sibsp": "int64",
+    "parch": "int64",
+    "fare": "float64",
+    "embarked": "object",
+    "class": "object",
+    "who": "object",
+    "adult_male": "bool",
+    "deck": "object",
+    "embark_town": "object",
+    "alive": "object",
+    "alone": "bool"
+  },
+  "numeric_summary": {
+    "age": {
+      "mean": 29.69911764705882,
+      "median": 28.0,
+      "std": 14.526497332334042,
+      "min": 0.42,
+      "max": 80.0,
+      "q1": 20.125,
+      "q3": 38.0,
+      "skew": 0.38910778230082693,
+      "iqr_outliers": 11
+    },
+    "fare": {
+      "mean": 32.204207968574636,
+      "median": 14.4542,
+      "std": 49.6934285971809,
+      "min": 0.0,
+      "max": 512.3292,
+      "q1": 7.9104,
+      "q3": 31.0,
+      "skew": 4.787316519674893,
+      "iqr_outliers": 116
+    },
+    "sibsp": {
+      "mean": 0.5230078563411896,
+      "median": 0.0,
+      "std": 1.1027434322934317,
+      "min": 0.0,
+      "max": 8.0,
+      "q1": 0.0,
+      "q3": 1.0,
+      "skew": 3.6953517271630565,
+      "iqr_outliers": 46
+    },
+    "parch": {
+      "mean": 0.38159371492704824,
+      "median": 0.0,
+      "std": 0.8060572211299483,
+      "min": 0.0,
+      "max": 6.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "skew": 2.7491170471010933,
+      "iqr_outliers": 213
+    }
+  },
+  "cleaning": {
+    "age_median_imputed": 28.0,
+    "age_imputed_n": 177,
+    "embarked_imputed_n": 2,
+    "deck_unknown_n": 688,
+    "cleaned_rows": 891,
+    "cleaned_missing_total": 0
+  },
+  "survival_by_pclass": {
+    "1": {
+      "n": 216,
+      "survivors": 136,
+      "rate": 0.6296296296296297
+    },
+    "2": {
+      "n": 184,
+      "survivors": 87,
+      "rate": 0.47282608695652173
+    },
+    "3": {
+      "n": 491,
+      "survivors": 119,
+      "rate": 0.24236252545824846
+    }
+  },
+  "survival_by_sex": {
+    "female": {
+      "n": 314,
+      "survivors": 233,
+      "rate": 0.7420382165605095
+    },
+    "male": {
+      "n": 577,
+      "survivors": 109,
+      "rate": 0.18890814558058924
+    }
+  },
+  "survival_by_embarked": {
+    "C": {
+      "n": 168,
+      "survivors": 93,
+      "rate": 0.5535714285714286
+    },
+    "Q": {
+      "n": 77,
+      "survivors": 30,
+      "rate": 0.38961038961038963
+    },
+    "S": {
+      "n": 646,
+      "survivors": 219,
+      "rate": 0.33900928792569657
+    }
+  },
+  "survival_by_who": {
+    "child": {
+      "n": 83,
+      "survivors": 49,
+      "rate": 0.5903614457831325
+    },
+    "man": {
+      "n": 537,
+      "survivors": 88,
+      "rate": 0.16387337057728119
+    },
+    "woman": {
+      "n": 271,
+      "survivors": 205,
+      "rate": 0.7564575645756457
+    }
+  },
+  "survival_by_age_group": {
+    "Child (0-12)": {
+      "n": 69,
+      "survivors": 40,
+      "rate": 0.5797101449275363
+    },
+    "Teen (13-18)": {
+      "n": 70,
+      "survivors": 30,
+      "rate": 0.42857142857142855
+    },
+    "Young adult (19-35)": {
+      "n": 535,
+      "survivors": 189,
+      "rate": 0.3532710280373832
+    },
+    "Adult (36-60)": {
+      "n": 195,
+      "survivors": 78,
+      "rate": 0.4
+    },
+    "Senior (60+)": {
+      "n": 22,
+      "survivors": 5,
+      "rate": 0.22727272727272727
+    }
+  },
+  "survival_by_fare_group": {
+    "Q1 lowest": {
+      "n": 223,
+      "survivors": 44,
+      "rate": 0.19730941704035873
+    },
+    "Q2": {
+      "n": 224,
+      "survivors": 68,
+      "rate": 0.30357142857142855
+    },
+    "Q3": {
+      "n": 222,
+      "survivors": 101,
+      "rate": 0.45495495495495497
+    },
+    "Q4 highest": {
+      "n": 222,
+      "survivors": 129,
+      "rate": 0.581081081081081
+    }
+  },
+  "survival_by_family_size": {
+    "1": {
+      "n": 537,
+      "survivors": 163,
+      "rate": 0.30353817504655495
+    },
+    "2": {
+      "n": 161,
+      "survivors": 89,
+      "rate": 0.5527950310559007
+    },
+    "3": {
+      "n": 102,
+      "survivors": 59,
+      "rate": 0.5784313725490197
+    },
+    "4": {
+      "n": 29,
+      "survivors": 21,
+      "rate": 0.7241379310344828
+    },
+    "5": {
+      "n": 15,
+      "survivors": 3,
+      "rate": 0.2
+    },
+    "6": {
+      "n": 22,
+      "survivors": 3,
+      "rate": 0.13636363636363635
+    },
+    "7": {
+      "n": 12,
+      "survivors": 4,
+      "rate": 0.3333333333333333
+    },
+    "8": {
+      "n": 6,
+      "survivors": 0,
+      "rate": 0.0
+    },
+    "11": {
+      "n": 7,
+      "survivors": 0,
+      "rate": 0.0
+    }
+  },
+  "survival_by_deck": {
+    "A": {
+      "n": 15,
+      "survivors": 7,
+      "rate": 0.4666666666666667
+    },
+    "B": {
+      "n": 47,
+      "survivors": 35,
+      "rate": 0.7446808510638298
+    },
+    "C": {
+      "n": 59,
+      "survivors": 35,
+      "rate": 0.5932203389830508
+    },
+    "D": {
+      "n": 33,
+      "survivors": 25,
+      "rate": 0.7575757575757576
+    },
+    "E": {
+      "n": 32,
+      "survivors": 24,
+      "rate": 0.75
+    },
+    "F": {
+      "n": 13,
+      "survivors": 8,
+      "rate": 0.6153846153846154
+    },
+    "G": {
+      "n": 4,
+      "survivors": 2,
+      "rate": 0.5
+    },
+    "Unknown": {
+      "n": 688,
+      "survivors": 206,
+      "rate": 0.29941860465116277
+    }
+  },
+  "survival_class_x_sex": {
+    "1": {
+      "female": 0.9680851063829787,
+      "male": 0.36885245901639346
+    },
+    "2": {
+      "female": 0.9210526315789473,
+      "male": 0.1574074074074074
+    },
+    "3": {
+      "female": 0.5,
+      "male": 0.13544668587896252
+    }
+  },
+  "corr_with_survived": {
+    "pclass": -0.33848103596101586,
+    "age": -0.06491041993052574,
+    "sibsp": -0.03532249888573588,
+    "parch": 0.08162940708348222,
+    "fare": 0.25730652238496177,
+    "family_size": 0.01663898928274531
+  },
+  "correlation_matrix": {
+    "survived": {
+      "survived": 1.0,
+      "pclass": -0.33848103596101514,
+      "age": -0.06491041993052588,
+      "sibsp": -0.035322498885735576,
+      "parch": 0.08162940708348335,
+      "fare": 0.2573065223849626,
+      "family_size": 0.016638989282745233
+    },
+    "pclass": {
+      "survived": -0.33848103596101514,
+      "pclass": 1.0,
+      "age": -0.33989832839258594,
+      "sibsp": 0.08308136284568686,
+      "parch": 0.018442671310748508,
+      "fare": -0.5494996199439076,
+      "family_size": 0.06599690843099823
+    },
+    "age": {
+      "survived": -0.06491041993052588,
+      "pclass": -0.33989832839258594,
+      "age": 1.0,
+      "sibsp": -0.23329633125248891,
+      "parch": -0.17248195403694871,
+      "fare": 0.0966884221803649,
+      "family_size": -0.24561915380861704
+    },
+    "sibsp": {
+      "survived": -0.035322498885735576,
+      "pclass": 0.08308136284568686,
+      "age": -0.23329633125248891,
+      "sibsp": 1.0,
+      "parch": 0.41483769862015624,
+      "fare": 0.159651043242161,
+      "family_size": 0.890711671869885
+    },
+    "parch": {
+      "survived": 0.08162940708348335,
+      "pclass": 0.018442671310748508,
+      "age": -0.17248195403694871,
+      "sibsp": 0.41483769862015624,
+      "parch": 1.0,
+      "fare": 0.21622494477076448,
+      "family_size": 0.7831107750000581
+    },
+    "fare": {
+      "survived": 0.2573065223849626,
+      "pclass": -0.5494996199439076,
+      "age": 0.0966884221803649,
+      "sibsp": 0.159651043242161,
+      "parch": 0.21622494477076448,
+      "fare": 1.0,
+      "family_size": 0.21713840705243376
+    },
+    "family_size": {
+      "survived": 0.016638989282745233,
+      "pclass": 0.06599690843099823,
+      "age": -0.24561915380861704,
+      "sibsp": 0.890711671869885,
+      "parch": 0.7831107750000581,
+      "fare": 0.21713840705243376,
+      "family_size": 1.0
+    }
+  },
+  "statistical_tests": {
+    "chi_square_sex_vs_survived": {
+      "chi2": 260.71702016732104,
+      "p_value": 1.1973570627755645e-58,
+      "dof": 1,
+      "cramers_v": 0.5409359434469282
+    },
+    "chi_square_pclass_vs_survived": {
+      "chi2": 102.88898875696056,
+      "p_value": 4.549251711298793e-23,
+      "dof": 2,
+      "cramers_v": 0.33981738800531175
+    },
+    "chi_square_embarked_vs_survived": {
+      "chi2": 25.964452881874784,
+      "p_value": 2.3008626481449577e-06,
+      "dof": 2,
+      "cramers_v": 0.17070676639164276
+    },
+    "chi_square_who_vs_survived": {
+      "chi2": 283.923050324233,
+      "p_value": 2.2227620817798914e-62,
+      "dof": 2,
+      "cramers_v": 0.5644967866491237
+    },
+    "welch_t_age_by_survival": {
+      "t": -1.8966053920256696,
+      "p_value": 0.058309159977757444,
+      "mean_survived": 28.29143274853801,
+      "mean_died": 30.028233151183972,
+      "median_survived": 28.0,
+      "median_died": 28.0,
+      "cohens_d": -0.13360471315381564,
+      "mannwhitney_u": 89779.5,
+      "mannwhitney_p": 0.2696731214886362
+    },
+    "welch_t_fare_by_survival": {
+      "t": 6.839099259085254,
+      "p_value": 2.6993323503141236e-11,
+      "mean_survived": 48.39540760233918,
+      "mean_died": 22.117886885245902,
+      "median_survived": 26.0,
+      "median_died": 10.5,
+      "cohens_d": 0.54691006153194,
+      "mannwhitney_u": 129951.5,
+      "mannwhitney_p": 4.553477179250237e-22
+    },
+    "welch_t_family_size_by_survival": {
+      "t": 0.5458079235123052,
+      "p_value": 0.5853351131843012,
+      "mean_survived": 1.9385964912280702,
+      "mean_died": 1.883424408014572,
+      "median_survived": 2.0,
+      "median_died": 1.0,
+      "cohens_d": 0.03418043425950578,
+      "mannwhitney_u": 110099.0,
+      "mannwhitney_p": 7.970801270915872e-07
+    }
+  },
+  "logistic_regression_optional": {
+    "cv_accuracy_mean": 0.7879040863724813,
+    "cv_accuracy_std": 0.016062522600672032,
+    "standardised_coefficients": {
+      "pclass": -0.897,
+      "age": -0.489,
+      "fare": 0.111,
+      "family_size": -0.347,
+      "sex_male": -1.297,
+      "embarked_Q": -0.025,
+      "embarked_S": -0.187
+    },
+    "note": "Interpretation aid only; Week 3 focus is EDA, not prediction."
+  }
+}

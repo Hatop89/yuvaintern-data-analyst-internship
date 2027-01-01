@@ -1,0 +1,1230 @@
+{
+  "data_disclosure": "Synthetic practice data, seed 42; not real company data.",
+  "cleaning": {
+    "rows_before": 1208,
+    "duplicates_removed": 8,
+    "missing_region_filled": 12,
+    "invalid_quantity_removed": 5,
+    "rows_after": 1195
+  },
+  "kpis": {
+    "total_orders": 1195,
+    "total_revenue_inr": 10831075.41,
+    "avg_order_value_inr": 9063.66,
+    "median_order_value_inr": 6305.91,
+    "std_order_value_inr": 8259.03,
+    "total_units_sold": 3545,
+    "date_min": "2026-01-02",
+    "date_max": "2026-12-31",
+    "top_category": "Electronics",
+    "top_category_revenue_inr": 5688404.05,
+    "top_category_share_pct": 52.5,
+    "top_region": "South",
+    "top_region_revenue_inr": 2865461.83,
+    "top_region_share_pct": 26.5,
+    "online_share_pct": 62.1,
+    "top_payment": "UPI",
+    "top_payment_share_pct": 47.2,
+    "discounted_orders_pct": 61.2,
+    "avg_discount_pct": 6.1,
+    "total_discount_value_inr": 701048.76,
+    "best_month": "2026-07",
+    "best_month_revenue_inr": 1144661.68,
+    "worst_month": "2026-05",
+    "worst_month_revenue_inr": 654778.77,
+    "category_revenue_inr": {
+      "Electronics": 5688404.05,
+      "Home & Kitchen": 1986743.07,
+      "Fashion": 1565435.79,
+      "Sports": 1295790.09,
+      "Books": 294702.41
+    },
+    "region_revenue_inr": {
+      "South": 2865461.83,
+      "North": 2771456.29,
+      "West": 2259347.48,
+      "East": 1722914.79,
+      "Central": 1056755.23,
+      "Unknown": 155139.79
+    },
+    "monthly_revenue_inr": {
+      "2026-01": 747052.75,
+      "2026-02": 1030084.48,
+      "2026-03": 768834.81,
+      "2026-04": 902506.9,
+      "2026-05": 654778.77,
+      "2026-06": 968580.27,
+      "2026-07": 1144661.68,
+      "2026-08": 993618.4,
+      "2026-09": 846021.85,
+      "2026-10": 984464.21,
+      "2026-11": 911138.71,
+      "2026-12": 879332.58
+    },
+    "channel_revenue_inr": {
+      "Online": 6727359.81,
+      "Store": 4103715.6
+    },
+    "payment_revenue_inr": {
+      "UPI": 5108611.69,
+      "Card": 3213195.54,
+      "Cash": 1292210.88,
+      "Net Banking": 1217057.3
+    }
+  },
+  "summary_by_category": [
+    {
+      "category": "Electronics",
+      "orders": 339,
+      "units": 1034,
+      "revenue_inr": 5688404.05,
+      "avg_order_value_inr": 16779.95,
+      "revenue_share_pct": 52.5
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 205,
+      "units": 608,
+      "revenue_inr": 1986743.07,
+      "avg_order_value_inr": 9691.43,
+      "revenue_share_pct": 18.3
+    },
+    {
+      "category": "Fashion",
+      "orders": 288,
+      "units": 827,
+      "revenue_inr": 1565435.79,
+      "avg_order_value_inr": 5435.54,
+      "revenue_share_pct": 14.5
+    },
+    {
+      "category": "Sports",
+      "orders": 208,
+      "units": 629,
+      "revenue_inr": 1295790.09,
+      "avg_order_value_inr": 6229.76,
+      "revenue_share_pct": 12.0
+    },
+    {
+      "category": "Books",
+      "orders": 155,
+      "units": 447,
+      "revenue_inr": 294702.41,
+      "avg_order_value_inr": 1901.31,
+      "revenue_share_pct": 2.7
+    }
+  ],
+  "summary_by_region": [
+    {
+      "region": "South",
+      "orders": 326,
+      "units": 943,
+      "revenue_inr": 2865461.83,
+      "avg_order_value_inr": 8789.76,
+      "revenue_share_pct": 26.5
+    },
+    {
+      "region": "North",
+      "orders": 318,
+      "units": 964,
+      "revenue_inr": 2771456.29,
+      "avg_order_value_inr": 8715.27,
+      "revenue_share_pct": 25.6
+    },
+    {
+      "region": "West",
+      "orders": 248,
+      "units": 735,
+      "revenue_inr": 2259347.48,
+      "avg_order_value_inr": 9110.27,
+      "revenue_share_pct": 20.9
+    },
+    {
+      "region": "East",
+      "orders": 189,
+      "units": 552,
+      "revenue_inr": 1722914.79,
+      "avg_order_value_inr": 9115.95,
+      "revenue_share_pct": 15.9
+    },
+    {
+      "region": "Central",
+      "orders": 102,
+      "units": 311,
+      "revenue_inr": 1056755.23,
+      "avg_order_value_inr": 10360.35,
+      "revenue_share_pct": 9.8
+    },
+    {
+      "region": "Unknown",
+      "orders": 12,
+      "units": 40,
+      "revenue_inr": 155139.79,
+      "avg_order_value_inr": 12928.32,
+      "revenue_share_pct": 1.4
+    }
+  ],
+  "monthly_growth": [
+    {
+      "month": "2026-01",
+      "orders": 90,
+      "units": 273,
+      "revenue_inr": 747052.75,
+      "avg_order_value_inr": 8300.59,
+      "mom_growth_pct": null,
+      "cumulative_revenue_inr": 747052.75,
+      "revenue_ma3_inr": null,
+      "orders_mom_pct": null
+    },
+    {
+      "month": "2026-02",
+      "orders": 115,
+      "units": 358,
+      "revenue_inr": 1030084.48,
+      "avg_order_value_inr": 8957.26,
+      "mom_growth_pct": 37.89,
+      "cumulative_revenue_inr": 1777137.23,
+      "revenue_ma3_inr": null,
+      "orders_mom_pct": 27.78
+    },
+    {
+      "month": "2026-03",
+      "orders": 89,
+      "units": 265,
+      "revenue_inr": 768834.81,
+      "avg_order_value_inr": 8638.59,
+      "mom_growth_pct": -25.36,
+      "cumulative_revenue_inr": 2545972.04,
+      "revenue_ma3_inr": 848657.35,
+      "orders_mom_pct": -22.61
+    },
+    {
+      "month": "2026-04",
+      "orders": 96,
+      "units": 292,
+      "revenue_inr": 902506.9,
+      "avg_order_value_inr": 9401.11,
+      "mom_growth_pct": 17.39,
+      "cumulative_revenue_inr": 3448478.94,
+      "revenue_ma3_inr": 900475.4,
+      "orders_mom_pct": 7.87
+    },
+    {
+      "month": "2026-05",
+      "orders": 75,
+      "units": 205,
+      "revenue_inr": 654778.77,
+      "avg_order_value_inr": 8730.38,
+      "mom_growth_pct": -27.45,
+      "cumulative_revenue_inr": 4103257.71,
+      "revenue_ma3_inr": 775373.49,
+      "orders_mom_pct": -21.88
+    },
+    {
+      "month": "2026-06",
+      "orders": 115,
+      "units": 343,
+      "revenue_inr": 968580.27,
+      "avg_order_value_inr": 8422.44,
+      "mom_growth_pct": 47.92,
+      "cumulative_revenue_inr": 5071837.98,
+      "revenue_ma3_inr": 841955.31,
+      "orders_mom_pct": 53.33
+    },
+    {
+      "month": "2026-07",
+      "orders": 108,
+      "units": 327,
+      "revenue_inr": 1144661.68,
+      "avg_order_value_inr": 10598.72,
+      "mom_growth_pct": 18.18,
+      "cumulative_revenue_inr": 6216499.66,
+      "revenue_ma3_inr": 922673.57,
+      "orders_mom_pct": -6.09
+    },
+    {
+      "month": "2026-08",
+      "orders": 102,
+      "units": 312,
+      "revenue_inr": 993618.4,
+      "avg_order_value_inr": 9741.36,
+      "mom_growth_pct": -13.2,
+      "cumulative_revenue_inr": 7210118.06,
+      "revenue_ma3_inr": 1035620.12,
+      "orders_mom_pct": -5.56
+    },
+    {
+      "month": "2026-09",
+      "orders": 100,
+      "units": 279,
+      "revenue_inr": 846021.85,
+      "avg_order_value_inr": 8460.22,
+      "mom_growth_pct": -14.85,
+      "cumulative_revenue_inr": 8056139.91,
+      "revenue_ma3_inr": 994767.31,
+      "orders_mom_pct": -1.96
+    },
+    {
+      "month": "2026-10",
+      "orders": 109,
+      "units": 313,
+      "revenue_inr": 984464.21,
+      "avg_order_value_inr": 9031.78,
+      "mom_growth_pct": 16.36,
+      "cumulative_revenue_inr": 9040604.12,
+      "revenue_ma3_inr": 941368.15,
+      "orders_mom_pct": 9.0
+    },
+    {
+      "month": "2026-11",
+      "orders": 86,
+      "units": 280,
+      "revenue_inr": 911138.71,
+      "avg_order_value_inr": 10594.64,
+      "mom_growth_pct": -7.45,
+      "cumulative_revenue_inr": 9951742.83,
+      "revenue_ma3_inr": 913874.92,
+      "orders_mom_pct": -21.1
+    },
+    {
+      "month": "2026-12",
+      "orders": 110,
+      "units": 298,
+      "revenue_inr": 879332.58,
+      "avg_order_value_inr": 7993.93,
+      "mom_growth_pct": -3.49,
+      "cumulative_revenue_inr": 10831075.41,
+      "revenue_ma3_inr": 924978.5,
+      "orders_mom_pct": 27.91
+    }
+  ],
+  "discount_analysis": [
+    {
+      "discount_pct": 0,
+      "orders": 464,
+      "units": 1391,
+      "revenue_inr": 4572792.27,
+      "avg_order_value_inr": 9855.16,
+      "avg_quantity": 3.0,
+      "avg_unit_price_inr": 3240.03,
+      "discount_value_inr": 0.0,
+      "order_share_pct": 38.8,
+      "revenue_share_pct": 42.2
+    },
+    {
+      "discount_pct": 5,
+      "orders": 289,
+      "units": 860,
+      "revenue_inr": 2716184.14,
+      "avg_order_value_inr": 9398.56,
+      "avg_quantity": 2.98,
+      "avg_unit_price_inr": 3291.78,
+      "discount_value_inr": 142957.12,
+      "order_share_pct": 24.2,
+      "revenue_share_pct": 25.1
+    },
+    {
+      "discount_pct": 10,
+      "orders": 226,
+      "units": 658,
+      "revenue_inr": 1736929.85,
+      "avg_order_value_inr": 7685.53,
+      "avg_quantity": 2.91,
+      "avg_unit_price_inr": 2906.39,
+      "discount_value_inr": 192992.25,
+      "order_share_pct": 18.9,
+      "revenue_share_pct": 16.0
+    },
+    {
+      "discount_pct": 15,
+      "orders": 143,
+      "units": 426,
+      "revenue_inr": 1172223.38,
+      "avg_order_value_inr": 8197.37,
+      "avg_quantity": 2.98,
+      "avg_unit_price_inr": 3063.23,
+      "discount_value_inr": 206862.95,
+      "order_share_pct": 12.0,
+      "revenue_share_pct": 10.8
+    },
+    {
+      "discount_pct": 20,
+      "orders": 73,
+      "units": 210,
+      "revenue_inr": 632945.77,
+      "avg_order_value_inr": 8670.49,
+      "avg_quantity": 2.88,
+      "avg_unit_price_inr": 3798.68,
+      "discount_value_inr": 158236.44,
+      "order_share_pct": 6.1,
+      "revenue_share_pct": 5.8
+    }
+  ],
+  "product_pareto": [
+    {
+      "product": "Smartwatch",
+      "category": "Electronics",
+      "orders": 91,
+      "units": 291,
+      "revenue_inr": 1656900.37,
+      "revenue_share_pct": 15.3,
+      "cumulative_share_pct": 15.3,
+      "rank": 1
+    },
+    {
+      "product": "Bluetooth Speaker",
+      "category": "Electronics",
+      "orders": 81,
+      "units": 252,
+      "revenue_inr": 1422330.11,
+      "revenue_share_pct": 13.13,
+      "cumulative_share_pct": 28.43,
+      "rank": 2
+    },
+    {
+      "product": "Laptop Stand",
+      "category": "Electronics",
+      "orders": 83,
+      "units": 251,
+      "revenue_inr": 1324880.37,
+      "revenue_share_pct": 12.23,
+      "cumulative_share_pct": 40.66,
+      "rank": 3
+    },
+    {
+      "product": "Headphones",
+      "category": "Electronics",
+      "orders": 84,
+      "units": 240,
+      "revenue_inr": 1284293.2,
+      "revenue_share_pct": 11.86,
+      "cumulative_share_pct": 52.52,
+      "rank": 4
+    },
+    {
+      "product": "Table Lamp",
+      "category": "Home & Kitchen",
+      "orders": 60,
+      "units": 186,
+      "revenue_inr": 568395.54,
+      "revenue_share_pct": 5.25,
+      "cumulative_share_pct": 57.77,
+      "rank": 5
+    },
+    {
+      "product": "Dinner Set",
+      "category": "Home & Kitchen",
+      "orders": 50,
+      "units": 152,
+      "revenue_inr": 515758.51,
+      "revenue_share_pct": 4.76,
+      "cumulative_share_pct": 62.53,
+      "rank": 6
+    },
+    {
+      "product": "Mixer Grinder",
+      "category": "Home & Kitchen",
+      "orders": 44,
+      "units": 135,
+      "revenue_inr": 461428.09,
+      "revenue_share_pct": 4.26,
+      "cumulative_share_pct": 66.79,
+      "rank": 7
+    },
+    {
+      "product": "Air Fryer",
+      "category": "Home & Kitchen",
+      "orders": 51,
+      "units": 135,
+      "revenue_inr": 441160.93,
+      "revenue_share_pct": 4.07,
+      "cumulative_share_pct": 70.86,
+      "rank": 8
+    },
+    {
+      "product": "Sneakers",
+      "category": "Fashion",
+      "orders": 78,
+      "units": 225,
+      "revenue_inr": 429384.76,
+      "revenue_share_pct": 3.96,
+      "cumulative_share_pct": 74.83,
+      "rank": 9
+    },
+    {
+      "product": "T-Shirt",
+      "category": "Fashion",
+      "orders": 72,
+      "units": 201,
+      "revenue_inr": 403193.43,
+      "revenue_share_pct": 3.72,
+      "cumulative_share_pct": 78.55,
+      "rank": 10
+    },
+    {
+      "product": "Jacket",
+      "category": "Fashion",
+      "orders": 65,
+      "units": 199,
+      "revenue_inr": 380484.93,
+      "revenue_share_pct": 3.51,
+      "cumulative_share_pct": 82.06,
+      "rank": 11
+    },
+    {
+      "product": "Cycling Helmet",
+      "category": "Sports",
+      "orders": 59,
+      "units": 186,
+      "revenue_inr": 367599.32,
+      "revenue_share_pct": 3.39,
+      "cumulative_share_pct": 85.46,
+      "rank": 12
+    },
+    {
+      "product": "Yoga Mat",
+      "category": "Sports",
+      "orders": 54,
+      "units": 167,
+      "revenue_inr": 354221.67,
+      "revenue_share_pct": 3.27,
+      "cumulative_share_pct": 88.73,
+      "rank": 13
+    },
+    {
+      "product": "Backpack",
+      "category": "Fashion",
+      "orders": 73,
+      "units": 202,
+      "revenue_inr": 352372.67,
+      "revenue_share_pct": 3.25,
+      "cumulative_share_pct": 91.98,
+      "rank": 14
+    },
+    {
+      "product": "Cricket Bat",
+      "category": "Sports",
+      "orders": 47,
+      "units": 142,
+      "revenue_inr": 327062.47,
+      "revenue_share_pct": 3.02,
+      "cumulative_share_pct": 95.0,
+      "rank": 15
+    },
+    {
+      "product": "Dumbbell Set",
+      "category": "Sports",
+      "orders": 48,
+      "units": 134,
+      "revenue_inr": 246906.63,
+      "revenue_share_pct": 2.28,
+      "cumulative_share_pct": 97.28,
+      "rank": 16
+    },
+    {
+      "product": "Data Science Book",
+      "category": "Books",
+      "orders": 39,
+      "units": 130,
+      "revenue_inr": 88943.36,
+      "revenue_share_pct": 0.82,
+      "cumulative_share_pct": 98.1,
+      "rank": 17
+    },
+    {
+      "product": "Exam Guide",
+      "category": "Books",
+      "orders": 46,
+      "units": 126,
+      "revenue_inr": 76118.67,
+      "revenue_share_pct": 0.7,
+      "cumulative_share_pct": 98.8,
+      "rank": 18
+    },
+    {
+      "product": "Comic Collection",
+      "category": "Books",
+      "orders": 35,
+      "units": 101,
+      "revenue_inr": 68385.82,
+      "revenue_share_pct": 0.63,
+      "cumulative_share_pct": 99.43,
+      "rank": 19
+    },
+    {
+      "product": "Novel",
+      "category": "Books",
+      "orders": 35,
+      "units": 90,
+      "revenue_inr": 61254.56,
+      "revenue_share_pct": 0.57,
+      "cumulative_share_pct": 100.0,
+      "rank": 20
+    }
+  ],
+  "pareto_meta": {
+    "products_total": 20,
+    "products_to_80pct_revenue": 11,
+    "top4_share_pct": 52.5,
+    "top_product": "Smartwatch"
+  },
+  "value_segments": [
+    {
+      "value_segment": "Budget (<3k)",
+      "orders": 316,
+      "revenue_inr": 558294.88,
+      "avg_order_value_inr": 1766.76,
+      "avg_discount_pct": 6.87,
+      "order_share_pct": 26.4,
+      "revenue_share_pct": 5.2
+    },
+    {
+      "value_segment": "Core (3-7k)",
+      "orders": 326,
+      "revenue_inr": 1565705.77,
+      "avg_order_value_inr": 4802.78,
+      "avg_discount_pct": 6.12,
+      "order_share_pct": 27.3,
+      "revenue_share_pct": 14.5
+    },
+    {
+      "value_segment": "Premium (7-12k)",
+      "orders": 234,
+      "revenue_inr": 2184798.53,
+      "avg_order_value_inr": 9336.75,
+      "avg_discount_pct": 5.98,
+      "order_share_pct": 19.6,
+      "revenue_share_pct": 20.2
+    },
+    {
+      "value_segment": "High-value (>12k)",
+      "orders": 319,
+      "revenue_inr": 6522276.23,
+      "avg_order_value_inr": 20446.01,
+      "avg_discount_pct": 5.47,
+      "order_share_pct": 26.7,
+      "revenue_share_pct": 60.2
+    }
+  ],
+  "channel_by_category": [
+    {
+      "category": "Books",
+      "Online": 189207.16,
+      "Store": 105495.25,
+      "online_share_pct": 64.2
+    },
+    {
+      "category": "Electronics",
+      "Online": 3481374.59,
+      "Store": 2207029.46,
+      "online_share_pct": 61.2
+    },
+    {
+      "category": "Fashion",
+      "Online": 1004711.25,
+      "Store": 560724.54,
+      "online_share_pct": 64.2
+    },
+    {
+      "category": "Home & Kitchen",
+      "Online": 1266530.94,
+      "Store": 720212.13,
+      "online_share_pct": 63.7
+    },
+    {
+      "category": "Sports",
+      "Online": 785535.87,
+      "Store": 510254.22,
+      "online_share_pct": 60.6
+    }
+  ],
+  "correlation": {
+    "quantity": {
+      "quantity": 1.0,
+      "unit_price_inr": 0.049,
+      "discount_pct": -0.021,
+      "revenue_inr": 0.534,
+      "gross_inr": 0.535,
+      "discount_value_inr": 0.277
+    },
+    "unit_price_inr": {
+      "quantity": 0.049,
+      "unit_price_inr": 1.0,
+      "discount_pct": 0.002,
+      "revenue_inr": 0.788,
+      "gross_inr": 0.792,
+      "discount_value_inr": 0.441
+    },
+    "discount_pct": {
+      "quantity": -0.021,
+      "unit_price_inr": 0.002,
+      "discount_pct": 1.0,
+      "revenue_inr": -0.082,
+      "gross_inr": -0.007,
+      "discount_value_inr": 0.618
+    },
+    "revenue_inr": {
+      "quantity": 0.534,
+      "unit_price_inr": 0.788,
+      "discount_pct": -0.082,
+      "revenue_inr": 1.0,
+      "gross_inr": 0.995,
+      "discount_value_inr": 0.46
+    },
+    "gross_inr": {
+      "quantity": 0.535,
+      "unit_price_inr": 0.792,
+      "discount_pct": -0.007,
+      "revenue_inr": 0.995,
+      "gross_inr": 1.0,
+      "discount_value_inr": 0.548
+    },
+    "discount_value_inr": {
+      "quantity": 0.277,
+      "unit_price_inr": 0.441,
+      "discount_pct": 0.618,
+      "revenue_inr": 0.46,
+      "gross_inr": 0.548,
+      "discount_value_inr": 1.0
+    }
+  },
+  "forecast": {
+    "slope_inr_per_month": 9804.71,
+    "intercept_inr": 838859.0,
+    "r_squared": 0.0682,
+    "ma3_forecast_inr": 924978.5,
+    "forecast_months": [
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "linear_trend_forecast_inr": [
+      966320.23,
+      976124.94,
+      985929.65
+    ],
+    "mape_in_sample_pct": 12.03,
+    "sklearn_slope_inr_per_month": 9804.71,
+    "sklearn_r_squared": 0.0682
+  },
+  "cohort_category_share_pct": {
+    "2026-01": {
+      "Books": 3.7,
+      "Electronics": 31.3,
+      "Fashion": 18.3,
+      "Home & Kitchen": 32.0,
+      "Sports": 14.7
+    },
+    "2026-02": {
+      "Books": 2.1,
+      "Electronics": 52.2,
+      "Fashion": 17.5,
+      "Home & Kitchen": 15.7,
+      "Sports": 12.5
+    },
+    "2026-03": {
+      "Books": 3.8,
+      "Electronics": 55.7,
+      "Fashion": 11.6,
+      "Home & Kitchen": 7.7,
+      "Sports": 21.2
+    },
+    "2026-04": {
+      "Books": 2.9,
+      "Electronics": 54.0,
+      "Fashion": 17.4,
+      "Home & Kitchen": 19.7,
+      "Sports": 6.0
+    },
+    "2026-05": {
+      "Books": 3.1,
+      "Electronics": 62.1,
+      "Fashion": 11.9,
+      "Home & Kitchen": 13.4,
+      "Sports": 9.5
+    },
+    "2026-06": {
+      "Books": 4.5,
+      "Electronics": 50.8,
+      "Fashion": 9.2,
+      "Home & Kitchen": 21.9,
+      "Sports": 13.5
+    },
+    "2026-07": {
+      "Books": 2.0,
+      "Electronics": 61.3,
+      "Fashion": 12.7,
+      "Home & Kitchen": 10.3,
+      "Sports": 13.8
+    },
+    "2026-08": {
+      "Books": 1.4,
+      "Electronics": 56.7,
+      "Fashion": 14.2,
+      "Home & Kitchen": 19.9,
+      "Sports": 7.8
+    },
+    "2026-09": {
+      "Books": 2.4,
+      "Electronics": 41.1,
+      "Fashion": 16.0,
+      "Home & Kitchen": 26.2,
+      "Sports": 14.4
+    },
+    "2026-10": {
+      "Books": 3.1,
+      "Electronics": 49.9,
+      "Fashion": 11.9,
+      "Home & Kitchen": 23.0,
+      "Sports": 12.2
+    },
+    "2026-11": {
+      "Books": 1.9,
+      "Electronics": 60.3,
+      "Fashion": 16.4,
+      "Home & Kitchen": 15.6,
+      "Sports": 5.8
+    },
+    "2026-12": {
+      "Books": 2.5,
+      "Electronics": 51.1,
+      "Fashion": 16.8,
+      "Home & Kitchen": 16.3,
+      "Sports": 13.3
+    }
+  },
+  "sql": {
+    "Q1 Top 5 products by revenue": [
+      {
+        "product": "Smartwatch",
+        "category": "Electronics",
+        "orders": 91,
+        "units": 291,
+        "revenue_inr": 1656900.37
+      },
+      {
+        "product": "Bluetooth Speaker",
+        "category": "Electronics",
+        "orders": 81,
+        "units": 252,
+        "revenue_inr": 1422330.11
+      },
+      {
+        "product": "Laptop Stand",
+        "category": "Electronics",
+        "orders": 83,
+        "units": 251,
+        "revenue_inr": 1324880.37
+      },
+      {
+        "product": "Headphones",
+        "category": "Electronics",
+        "orders": 84,
+        "units": 240,
+        "revenue_inr": 1284293.2
+      },
+      {
+        "product": "Table Lamp",
+        "category": "Home & Kitchen",
+        "orders": 60,
+        "units": 186,
+        "revenue_inr": 568395.54
+      }
+    ],
+    "Q2 Revenue by channel and payment method": [
+      {
+        "channel": "Online",
+        "payment_method": "UPI",
+        "orders": 339,
+        "revenue_inr": 3057174.41
+      },
+      {
+        "channel": "Online",
+        "payment_method": "Card",
+        "orders": 240,
+        "revenue_inr": 2065335.72
+      },
+      {
+        "channel": "Store",
+        "payment_method": "UPI",
+        "orders": 220,
+        "revenue_inr": 2051437.28
+      },
+      {
+        "channel": "Store",
+        "payment_method": "Card",
+        "orders": 130,
+        "revenue_inr": 1147859.82
+      },
+      {
+        "channel": "Online",
+        "payment_method": "Net Banking",
+        "orders": 85,
+        "revenue_inr": 855188.99
+      },
+      {
+        "channel": "Online",
+        "payment_method": "Cash",
+        "orders": 79,
+        "revenue_inr": 749660.69
+      },
+      {
+        "channel": "Store",
+        "payment_method": "Cash",
+        "orders": 56,
+        "revenue_inr": 542550.19
+      },
+      {
+        "channel": "Store",
+        "payment_method": "Net Banking",
+        "orders": 46,
+        "revenue_inr": 361868.31
+      }
+    ],
+    "Q3 Average order value by discount band": [
+      {
+        "discount_pct": 0,
+        "orders": 464,
+        "avg_order_value_inr": 9855.16,
+        "avg_quantity": 3.0
+      },
+      {
+        "discount_pct": 5,
+        "orders": 289,
+        "avg_order_value_inr": 9398.56,
+        "avg_quantity": 2.98
+      },
+      {
+        "discount_pct": 10,
+        "orders": 226,
+        "avg_order_value_inr": 7685.53,
+        "avg_quantity": 2.91
+      },
+      {
+        "discount_pct": 15,
+        "orders": 143,
+        "avg_order_value_inr": 8197.37,
+        "avg_quantity": 2.98
+      },
+      {
+        "discount_pct": 20,
+        "orders": 73,
+        "avg_order_value_inr": 8670.49,
+        "avg_quantity": 2.88
+      }
+    ],
+    "Q4 Monthly revenue with cumulative total (window function)": [
+      {
+        "month": "2026-01",
+        "orders": 90,
+        "revenue_inr": 747052.75,
+        "cumulative_revenue_inr": 747052.75,
+        "revenue_rank": 11
+      },
+      {
+        "month": "2026-02",
+        "orders": 115,
+        "revenue_inr": 1030084.48,
+        "cumulative_revenue_inr": 1777137.23,
+        "revenue_rank": 2
+      },
+      {
+        "month": "2026-03",
+        "orders": 89,
+        "revenue_inr": 768834.81,
+        "cumulative_revenue_inr": 2545972.04,
+        "revenue_rank": 10
+      },
+      {
+        "month": "2026-04",
+        "orders": 96,
+        "revenue_inr": 902506.9,
+        "cumulative_revenue_inr": 3448478.94,
+        "revenue_rank": 7
+      },
+      {
+        "month": "2026-05",
+        "orders": 75,
+        "revenue_inr": 654778.77,
+        "cumulative_revenue_inr": 4103257.71,
+        "revenue_rank": 12
+      },
+      {
+        "month": "2026-06",
+        "orders": 115,
+        "revenue_inr": 968580.27,
+        "cumulative_revenue_inr": 5071837.98,
+        "revenue_rank": 5
+      },
+      {
+        "month": "2026-07",
+        "orders": 108,
+        "revenue_inr": 1144661.68,
+        "cumulative_revenue_inr": 6216499.66,
+        "revenue_rank": 1
+      },
+      {
+        "month": "2026-08",
+        "orders": 102,
+        "revenue_inr": 993618.4,
+        "cumulative_revenue_inr": 7210118.06,
+        "revenue_rank": 3
+      },
+      {
+        "month": "2026-09",
+        "orders": 100,
+        "revenue_inr": 846021.85,
+        "cumulative_revenue_inr": 8056139.91,
+        "revenue_rank": 9
+      },
+      {
+        "month": "2026-10",
+        "orders": 109,
+        "revenue_inr": 984464.21,
+        "cumulative_revenue_inr": 9040604.12,
+        "revenue_rank": 4
+      },
+      {
+        "month": "2026-11",
+        "orders": 86,
+        "revenue_inr": 911138.71,
+        "cumulative_revenue_inr": 9951742.83,
+        "revenue_rank": 6
+      },
+      {
+        "month": "2026-12",
+        "orders": 110,
+        "revenue_inr": 879332.58,
+        "cumulative_revenue_inr": 10831075.41,
+        "revenue_rank": 8
+      }
+    ],
+    "Q5 Category share with CTE": [
+      {
+        "category": "Electronics",
+        "revenue_inr": 5688404.05,
+        "share_pct": 52.5
+      },
+      {
+        "category": "Home & Kitchen",
+        "revenue_inr": 1986743.07,
+        "share_pct": 18.3
+      },
+      {
+        "category": "Fashion",
+        "revenue_inr": 1565435.79,
+        "share_pct": 14.5
+      },
+      {
+        "category": "Sports",
+        "revenue_inr": 1295790.09,
+        "share_pct": 12.0
+      },
+      {
+        "category": "Books",
+        "revenue_inr": 294702.41,
+        "share_pct": 2.7
+      }
+    ],
+    "Q6 Order value segments (CASE)": [
+      {
+        "value_segment": "High-value (>12k)",
+        "orders": 319,
+        "revenue_inr": 6522276.23,
+        "avg_discount_pct": 5.47
+      },
+      {
+        "value_segment": "Premium (7-12k)",
+        "orders": 234,
+        "revenue_inr": 2184798.53,
+        "avg_discount_pct": 5.98
+      },
+      {
+        "value_segment": "Core (3-7k)",
+        "orders": 326,
+        "revenue_inr": 1565705.77,
+        "avg_discount_pct": 6.12
+      },
+      {
+        "value_segment": "Budget (<3k)",
+        "orders": 316,
+        "revenue_inr": 558294.88,
+        "avg_discount_pct": 6.87
+      }
+    ],
+    "Q7 Regions beating overall AOV (HAVING + subquery)": [
+      {
+        "region": "Unknown",
+        "orders": 12,
+        "avg_order_value_inr": 12928.32
+      },
+      {
+        "region": "Central",
+        "orders": 102,
+        "avg_order_value_inr": 10360.35
+      },
+      {
+        "region": "East",
+        "orders": 189,
+        "avg_order_value_inr": 9115.95
+      },
+      {
+        "region": "West",
+        "orders": 248,
+        "avg_order_value_inr": 9110.27
+      }
+    ],
+    "Q8 Product ranking within category (JOIN + RANK)": [
+      {
+        "category": "Books",
+        "product": "Data Science Book",
+        "revenue_inr": 88943.36,
+        "rank_in_category": 1,
+        "price_band": "Low"
+      },
+      {
+        "category": "Books",
+        "product": "Exam Guide",
+        "revenue_inr": 76118.67,
+        "rank_in_category": 2,
+        "price_band": "Low"
+      },
+      {
+        "category": "Books",
+        "product": "Comic Collection",
+        "revenue_inr": 68385.82,
+        "rank_in_category": 3,
+        "price_band": "Low"
+      },
+      {
+        "category": "Books",
+        "product": "Novel",
+        "revenue_inr": 61254.56,
+        "rank_in_category": 4,
+        "price_band": "Low"
+      },
+      {
+        "category": "Electronics",
+        "product": "Smartwatch",
+        "revenue_inr": 1656900.37,
+        "rank_in_category": 1,
+        "price_band": "High"
+      },
+      {
+        "category": "Electronics",
+        "product": "Bluetooth Speaker",
+        "revenue_inr": 1422330.11,
+        "rank_in_category": 2,
+        "price_band": "High"
+      },
+      {
+        "category": "Electronics",
+        "product": "Laptop Stand",
+        "revenue_inr": 1324880.37,
+        "rank_in_category": 3,
+        "price_band": "High"
+      },
+      {
+        "category": "Electronics",
+        "product": "Headphones",
+        "revenue_inr": 1284293.2,
+        "rank_in_category": 4,
+        "price_band": "High"
+      },
+      {
+        "category": "Fashion",
+        "product": "Sneakers",
+        "revenue_inr": 429384.76,
+        "rank_in_category": 1,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Fashion",
+        "product": "T-Shirt",
+        "revenue_inr": 403193.43,
+        "rank_in_category": 2,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Fashion",
+        "product": "Jacket",
+        "revenue_inr": 380484.93,
+        "rank_in_category": 3,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Fashion",
+        "product": "Backpack",
+        "revenue_inr": 352372.67,
+        "rank_in_category": 4,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Home & Kitchen",
+        "product": "Table Lamp",
+        "revenue_inr": 568395.54,
+        "rank_in_category": 1,
+        "price_band": "Mid-High"
+      },
+      {
+        "category": "Home & Kitchen",
+        "product": "Dinner Set",
+        "revenue_inr": 515758.51,
+        "rank_in_category": 2,
+        "price_band": "Mid-High"
+      },
+      {
+        "category": "Home & Kitchen",
+        "product": "Mixer Grinder",
+        "revenue_inr": 461428.09,
+        "rank_in_category": 3,
+        "price_band": "Mid-High"
+      },
+      {
+        "category": "Home & Kitchen",
+        "product": "Air Fryer",
+        "revenue_inr": 441160.93,
+        "rank_in_category": 4,
+        "price_band": "Mid-High"
+      },
+      {
+        "category": "Sports",
+        "product": "Cycling Helmet",
+        "revenue_inr": 367599.32,
+        "rank_in_category": 1,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Sports",
+        "product": "Yoga Mat",
+        "revenue_inr": 354221.67,
+        "rank_in_category": 2,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Sports",
+        "product": "Cricket Bat",
+        "revenue_inr": 327062.47,
+        "rank_in_category": 3,
+        "price_band": "Mid"
+      },
+      {
+        "category": "Sports",
+        "product": "Dumbbell Set",
+        "revenue_inr": 246906.63,
+        "rank_in_category": 4,
+        "price_band": "Mid"
+      }
+    ]
+  },
+  "sql_queries": {
+    "Q1 Top 5 products by revenue": "SELECT product, category, COUNT(*) AS orders, SUM(quantity) AS units, ROUND(SUM(revenue_inr),2) AS revenue_inr FROM sales GROUP BY product, category ORDER BY revenue_inr DESC LIMIT 5;",
+    "Q2 Revenue by channel and payment method": "SELECT channel, payment_method, COUNT(*) AS orders, ROUND(SUM(revenue_inr),2) AS revenue_inr FROM sales GROUP BY channel, payment_method ORDER BY revenue_inr DESC;",
+    "Q3 Average order value by discount band": "SELECT discount_pct, COUNT(*) AS orders, ROUND(AVG(revenue_inr),2) AS avg_order_value_inr, ROUND(AVG(quantity),2) AS avg_quantity FROM sales GROUP BY discount_pct ORDER BY discount_pct;",
+    "Q4 Monthly revenue with cumulative total (window function)": "WITH monthly AS ( SELECT month, COUNT(*) AS orders, ROUND(SUM(revenue_inr),2) AS revenue_inr FROM sales GROUP BY month) SELECT month, orders, revenue_inr, ROUND(SUM(revenue_inr) OVER (ORDER BY month),2) AS cumulative_revenue_inr, RANK() OVER (ORDER BY revenue_inr DESC) AS revenue_rank FROM monthly ORDER BY month;",
+    "Q5 Category share with CTE": "WITH cat AS (SELECT category, ROUND(SUM(revenue_inr),2) AS revenue_inr FROM sales GROUP BY category), total AS (SELECT SUM(revenue_inr) AS grand FROM cat) SELECT category, revenue_inr, ROUND(100.0*revenue_inr/(SELECT grand FROM total),1) AS share_pct FROM cat ORDER BY revenue_inr DESC;",
+    "Q6 Order value segments (CASE)": "SELECT CASE WHEN revenue_inr < 3000 THEN 'Budget (<3k)' WHEN revenue_inr < 7000 THEN 'Core (3-7k)' WHEN revenue_inr < 12000 THEN 'Premium (7-12k)' ELSE 'High-value (>12k)' END AS value_segment, COUNT(*) AS orders, ROUND(SUM(revenue_inr),2) AS revenue_inr, ROUND(AVG(discount_pct),2) AS avg_discount_pct FROM sales GROUP BY value_segment ORDER BY revenue_inr DESC;",
+    "Q7 Regions beating overall AOV (HAVING + subquery)": "SELECT region, COUNT(*) AS orders, ROUND(AVG(revenue_inr),2) AS avg_order_value_inr FROM sales GROUP BY region HAVING AVG(revenue_inr) > (SELECT AVG(revenue_inr) FROM sales) ORDER BY avg_order_value_inr DESC;",
+    "Q8 Product ranking within category (JOIN + RANK)": "SELECT s.category, s.product, ROUND(SUM(s.revenue_inr),2) AS revenue_inr, RANK() OVER (PARTITION BY s.category ORDER BY SUM(s.revenue_inr) DESC) AS rank_in_category, d.price_band FROM sales s JOIN dim_category d ON d.category = s.category GROUP BY s.category, s.product, d.price_band ORDER BY s.category, rank_in_category;"
+  }
+}

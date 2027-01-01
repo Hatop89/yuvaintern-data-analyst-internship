@@ -1,0 +1,21 @@
+category,product,revenue_inr,rank_in_category,price_band
+Books,Data Science Book,88943.36,1,Low
+Books,Exam Guide,76118.67,2,Low
+Books,Comic Collection,68385.82,3,Low
+Books,Novel,61254.56,4,Low
+Electronics,Smartwatch,1656900.37,1,High
+Electronics,Bluetooth Speaker,1422330.11,2,High
+Electronics,Laptop Stand,1324880.37,3,High
+Electronics,Headphones,1284293.2,4,High
+Fashion,Sneakers,429384.76,1,Mid
+Fashion,T-Shirt,403193.43,2,Mid
+Fashion,Jacket,380484.93,3,Mid
+Fashion,Backpack,352372.67,4,Mid
+Home & Kitchen,Table Lamp,568395.54,1,Mid-High
+Home & Kitchen,Dinner Set,515758.51,2,Mid-High
+Home & Kitchen,Mixer Grinder,461428.09,3,Mid-High
+Home & Kitchen,Air Fryer,441160.93,4,Mid-High
+Sports,Cycling Helmet,367599.32,1,Mid
+Sports,Yoga Mat,354221.67,2,Mid
+Sports,Cricket Bat,327062.47,3,Mid
+Sports,Dumbbell Set,246906.63,4,Mid

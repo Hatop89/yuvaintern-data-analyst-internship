@@ -1,0 +1,462 @@
+{
+  "dataset": "Tips via seaborn load_dataset('tips'); Bryant & Smith (1995)",
+  "rows": 244,
+  "columns": [
+    "total_bill",
+    "tip",
+    "sex",
+    "smoker",
+    "day",
+    "time",
+    "size"
+  ],
+  "clean_rows": 243,
+  "missing_total": 0,
+  "duplicates": 1,
+  "invalid_range_rows": 0,
+  "describe": {
+    "total_bill": {
+      "count": 243.0,
+      "mean": 19.8139,
+      "std": 8.9101,
+      "min": 3.07,
+      "25%": 13.38,
+      "50%": 17.81,
+      "75%": 24.175,
+      "max": 50.81
+    },
+    "tip": {
+      "count": 243.0,
+      "mean": 3.0024,
+      "std": 1.385,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 2.92,
+      "75%": 3.575,
+      "max": 10.0
+    },
+    "size": {
+      "count": 243.0,
+      "mean": 2.572,
+      "std": 0.9524,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 6.0
+    },
+    "tip_pct": {
+      "count": 243.0,
+      "mean": 16.0831,
+      "std": 6.1197,
+      "min": 3.5638,
+      "25%": 12.8833,
+      "50%": 15.5219,
+      "75%": 19.1746,
+      "max": 71.0345
+    },
+    "bill_per_person": {
+      "count": 243.0,
+      "mean": 7.8939,
+      "std": 2.919,
+      "min": 2.875,
+      "25%": 5.8,
+      "50%": 7.26,
+      "75%": 9.39,
+      "max": 20.275
+    }
+  },
+  "means": {
+    "total_bill": 19.8139,
+    "tip": 3.0024,
+    "tip_pct": 16.0831,
+    "size": 2.572
+  },
+  "medians": {
+    "total_bill": 17.81,
+    "tip": 2.92,
+    "tip_pct": 15.5219
+  },
+  "std": {
+    "total_bill": 8.9101,
+    "tip": 1.385,
+    "tip_pct": 6.1197
+  },
+  "skew": {
+    "total_bill": 1.1274,
+    "tip": 1.4598,
+    "tip_pct": 3.3413
+  },
+  "total_bill_iqr": {
+    "q1": 13.38,
+    "q3": 24.17,
+    "iqr": 10.79,
+    "outlier_rows": 9,
+    "max_bill": 50.81
+  },
+  "dinner_bill_gt30": {
+    "n": 27,
+    "mean_tip": 4.4367,
+    "mean_tip_pct": 11.7463
+  },
+  "by_day": {
+    "Thur": {
+      "n": 61.0,
+      "mean_bill": 17.76,
+      "mean_tip": 2.784,
+      "mean_tip_pct": 16.14,
+      "revenue": 1083.33
+    },
+    "Fri": {
+      "n": 19.0,
+      "mean_bill": 17.152,
+      "mean_tip": 2.735,
+      "mean_tip_pct": 16.991,
+      "revenue": 325.88
+    },
+    "Sat": {
+      "n": 87.0,
+      "mean_bill": 20.441,
+      "mean_tip": 2.993,
+      "mean_tip_pct": 15.315,
+      "revenue": 1778.4
+    },
+    "Sun": {
+      "n": 76.0,
+      "mean_bill": 21.41,
+      "mean_tip": 3.255,
+      "mean_tip_pct": 16.69,
+      "revenue": 1627.16
+    }
+  },
+  "by_time": {
+    "Dinner": {
+      "n": 176.0,
+      "mean_bill": 20.797,
+      "mean_tip": 3.103,
+      "mean_tip_pct": 15.952
+    },
+    "Lunch": {
+      "n": 67.0,
+      "mean_bill": 17.231,
+      "mean_tip": 2.739,
+      "mean_tip_pct": 16.428
+    }
+  },
+  "by_smoker": {
+    "No": {
+      "n": 151.0,
+      "mean_bill": 19.188,
+      "mean_tip": 2.992,
+      "mean_tip_pct": 15.933
+    },
+    "Yes": {
+      "n": 92.0,
+      "mean_bill": 20.841,
+      "mean_tip": 3.02,
+      "mean_tip_pct": 16.33
+    }
+  },
+  "by_sex": {
+    "Female": {
+      "n": 86.0,
+      "mean_bill": 18.116,
+      "mean_tip": 2.843,
+      "mean_tip_pct": 16.664
+    },
+    "Male": {
+      "n": 157.0,
+      "mean_bill": 20.744,
+      "mean_tip": 3.09,
+      "mean_tip_pct": 15.765
+    }
+  },
+  "pivot_tip_pct_day_time": {
+    "Thur": {
+      "Dinner": 15.974,
+      "Lunch": 16.142
+    },
+    "Fri": {
+      "Dinner": 15.892,
+      "Lunch": 18.876
+    },
+    "Sat": {
+      "Dinner": 15.315,
+      "Lunch": null
+    },
+    "Sun": {
+      "Dinner": 16.69,
+      "Lunch": null
+    }
+  },
+  "pivot_counts_day_time": {
+    "Thur": {
+      "Dinner": 1,
+      "Lunch": 60
+    },
+    "Fri": {
+      "Dinner": 12,
+      "Lunch": 7
+    },
+    "Sat": {
+      "Dinner": 87,
+      "Lunch": 0
+    },
+    "Sun": {
+      "Dinner": 76,
+      "Lunch": 0
+    }
+  },
+  "tip_band_counts": {
+    "Standard (10-20%)": 177,
+    "Generous (>20%)": 39,
+    "Low (<10%)": 27
+  },
+  "by_weekend": {
+    "False": {
+      "n": 80.0,
+      "mean_bill": 17.615,
+      "mean_tip_pct": 16.342
+    },
+    "True": {
+      "n": 163.0,
+      "mean_bill": 20.893,
+      "mean_tip_pct": 15.956
+    }
+  },
+  "merge": {
+    "rows": 243,
+    "unmatched": 0
+  },
+  "datetime_demo": "synthetic anchor dates 2026-12-03..06 mapped from day labels; not in source data",
+  "top5_bills": [
+    {
+      "total_bill": "50.81",
+      "tip": "10.0",
+      "tip_pct": "19.681",
+      "day": "Sat",
+      "time": "Dinner",
+      "size": "3"
+    },
+    {
+      "total_bill": "48.33",
+      "tip": "9.0",
+      "tip_pct": "18.622",
+      "day": "Sat",
+      "time": "Dinner",
+      "size": "4"
+    },
+    {
+      "total_bill": "48.27",
+      "tip": "6.73",
+      "tip_pct": "13.942",
+      "day": "Sat",
+      "time": "Dinner",
+      "size": "4"
+    },
+    {
+      "total_bill": "48.17",
+      "tip": "5.0",
+      "tip_pct": "10.38",
+      "day": "Sun",
+      "time": "Dinner",
+      "size": "6"
+    },
+    {
+      "total_bill": "45.35",
+      "tip": "3.5",
+      "tip_pct": "7.718",
+      "day": "Sun",
+      "time": "Dinner",
+      "size": "3"
+    }
+  ],
+  "numpy": {
+    "bill_percentiles_10_25_50_75_90": [
+      10.34,
+      13.38,
+      17.81,
+      24.175,
+      32.29
+    ],
+    "bill_gt30_n": 32,
+    "bill_gt30_pct": 13.17,
+    "mean_tip_bill_gt30": 4.5831,
+    "mean_tip_bill_le30": 2.7627,
+    "z_max_bill": 3.4788,
+    "corr_matrix_bill_tip_size": [
+      [
+        1.0,
+        0.675,
+        0.5976
+      ],
+      [
+        0.675,
+        1.0,
+        0.4884
+      ],
+      [
+        0.5976,
+        0.4884,
+        1.0
+      ]
+    ],
+    "lstsq_intercept": 0.9235,
+    "lstsq_slope": 0.1049,
+    "bootstrap_mean_tip_ci95": [
+      2.8283,
+      3.1876
+    ]
+  },
+  "correlation": {
+    "pearson_r": 0.675,
+    "pearson_p": 1.1352110204087737e-33,
+    "spearman_rho": 0.6774,
+    "spearman_p": 5.434033731811472e-34
+  },
+  "regression_tip_on_bill": {
+    "intercept": 0.9235,
+    "slope": 0.1049,
+    "r_squared": 0.4556,
+    "p_value": 1.1352110204087865e-33,
+    "slope_stderr": 0.0074
+  },
+  "correlation_bill_tip_pct": {
+    "pearson_r": -0.3394,
+    "p": 5.784726926680295e-08
+  },
+  "ttest_tip_smoker_yes_vs_no": {
+    "n_a": 92,
+    "n_b": 151,
+    "mean_a": 3.0197,
+    "mean_b": 2.9919,
+    "t": 0.1508,
+    "p": 0.880274,
+    "cohens_d": 0.02
+  },
+  "ttest_tip_pct_smoker_yes_vs_no": {
+    "n_a": 92,
+    "n_b": 151,
+    "mean_a": 16.3298,
+    "mean_b": 15.9328,
+    "t": 0.418,
+    "p": 0.676702,
+    "cohens_d": 0.0648
+  },
+  "ttest_tip_dinner_vs_lunch": {
+    "n_a": 176,
+    "n_b": 67,
+    "mean_a": 3.1027,
+    "mean_b": 2.739,
+    "t": 1.9839,
+    "p": 0.049219,
+    "cohens_d": 0.2639
+  },
+  "ttest_tip_pct_dinner_vs_lunch": {
+    "n_a": 176,
+    "n_b": 67,
+    "mean_a": 15.9518,
+    "mean_b": 16.4281,
+    "t": -0.6711,
+    "p": 0.502936,
+    "cohens_d": -0.0777
+  },
+  "shapiro_tip_pct": {
+    "W": 0.7999,
+    "p": 5.822939245556018e-17
+  },
+  "mannwhitney_tip_pct_smoker": {
+    "U": 6635.5,
+    "p": 0.559707
+  },
+  "by_size": {
+    "1": {
+      "n": 4,
+      "mean_bill": 7.2425,
+      "mean_tip": 1.4375
+    },
+    "2": {
+      "n": 155,
+      "mean_bill": 16.4703,
+      "mean_tip": 2.5861
+    },
+    "3": {
+      "n": 38,
+      "mean_bill": 23.2776,
+      "mean_tip": 3.3932
+    },
+    "4": {
+      "n": 37,
+      "mean_bill": 28.6135,
+      "mean_tip": 4.1354
+    },
+    "5": {
+      "n": 5,
+      "mean_bill": 30.068,
+      "mean_tip": 4.028
+    },
+    "6": {
+      "n": 4,
+      "mean_bill": 34.83,
+      "mean_tip": 5.225
+    }
+  },
+  "corr_matrix": {
+    "total_bill": {
+      "total_bill": 1.0,
+      "tip": 0.675,
+      "size": 0.5976,
+      "tip_pct": -0.3394,
+      "bill_per_person": 0.6471
+    },
+    "tip": {
+      "total_bill": 0.675,
+      "tip": 1.0,
+      "size": 0.4884,
+      "tip_pct": 0.3424,
+      "bill_per_person": 0.3465
+    },
+    "size": {
+      "total_bill": 0.5976,
+      "tip": 0.4884,
+      "size": 1.0,
+      "tip_pct": -0.1433,
+      "bill_per_person": -0.1768
+    },
+    "tip_pct": {
+      "total_bill": -0.3394,
+      "tip": 0.3424,
+      "size": -0.1433,
+      "tip_pct": 1.0,
+      "bill_per_person": -0.3145
+    },
+    "bill_per_person": {
+      "total_bill": 0.6471,
+      "tip": 0.3465,
+      "size": -0.1768,
+      "tip_pct": -0.3145,
+      "bill_per_person": 1.0
+    }
+  },
+  "charts": [
+    "01_hist_total_bill.png",
+    "02_hist_tip_pct.png",
+    "03_bar_tip_pct_by_day.png",
+    "04_box_tip_time_smoker.png",
+    "05_violin_tip_pct_day.png",
+    "06_scatter_bill_tip_regression.png",
+    "07_line_by_party_size.png",
+    "08_heatmap_tip_pct_day_time.png",
+    "09_heatmap_correlation.png",
+    "10_pairplot.png",
+    "11_bar_revenue_by_day.png",
+    "12_count_day_time.png"
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "pandas": "2.1.4",
+    "numpy": "1.26.4",
+    "seaborn": "0.13.2",
+    "matplotlib": "3.6.3"
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "seed": 42,
+  "oop_demo": [
+    {
+      "id": 1,
+      "group": "B",
+      "average": 75.93,
+      "grade": "B"
+    },
+    {
+      "id": 2,
+      "group": "A",
+      "average": 72.68,
+      "grade": "B"
+    },
+    {
+      "id": 3,
+      "group": "B",
+      "average": 54.65,
+      "grade": "D"
+    },
+    {
+      "id": 4,
+      "group": "B",
+      "average": 78.52,
+      "grade": "B"
+    },
+    {
+      "id": 5,
+      "group": "A",
+      "average": 70.3,
+      "grade": "B"
+    }
+  ],
+  "error_handling_demo": {
+    "safe_divide_10_by_4": 2.5
+  },
+  "student_descriptives": {
+    "study_hours_per_week": {
+      "n": 240,
+      "mean": 5.9874,
+      "median": 6.105,
+      "mode": 6.7,
+      "std_sample": 2.0293,
+      "std_population": 2.0251,
+      "variance_sample": 4.118,
+      "min": 0.87,
+      "max": 11.81,
+      "range": 10.94,
+      "q1": 4.6325,
+      "q3": 7.235,
+      "iqr": 2.6025,
+      "skewness": -0.041,
+      "kurtosis_excess": -0.1803,
+      "cv_percent": 33.8927
+    },
+    "attendance_percent": {
+      "n": 240,
+      "mean": 81.0295,
+      "median": 81.135,
+      "mode": 100.0,
+      "std_sample": 9.9145,
+      "std_population": 9.8939,
+      "variance_sample": 98.2983,
+      "min": 52.35,
+      "max": 100.0,
+      "range": 47.65,
+      "q1": 74.1675,
+      "q3": 87.8025,
+      "iqr": 13.635,
+      "skewness": -0.187,
+      "kurtosis_excess": -0.2451,
+      "cv_percent": 12.2357
+    },
+    "maths": {
+      "n": 240,
+      "mean": 79.2746,
+      "median": 79.765,
+      "mode": 100.0,
+      "std_sample": 11.1444,
+      "std_population": 11.1212,
+      "variance_sample": 124.1982,
+      "min": 44.0,
+      "max": 100.0,
+      "range": 56.0,
+      "q1": 71.4425,
+      "q3": 86.655,
+      "iqr": 15.2125,
+      "skewness": -0.3365,
+      "kurtosis_excess": 0.1788,
+      "cv_percent": 14.058
+    },
+    "science": {
+      "n": 240,
+      "mean": 71.6254,
+      "median": 71.12,
+      "mode": 69.04,
+      "std_sample": 10.3153,
+      "std_population": 10.2938,
+      "variance_sample": 106.4057,
+      "min": 40.24,
+      "max": 97.62,
+      "range": 57.38,
+      "q1": 65.82,
+      "q3": 79.2125,
+      "iqr": 13.3925,
+      "skewness": -0.2589,
+      "kurtosis_excess": 0.0203,
+      "cv_percent": 14.4018
+    },
+    "english": {
+      "n": 240,
+      "mean": 73.767,
+      "median": 73.47,
+      "mode": 78.6,
+      "std_sample": 9.3898,
+      "std_population": 9.3702,
+      "variance_sample": 88.1683,
+      "min": 46.97,
+      "max": 100.0,
+      "range": 53.03,
+      "q1": 67.845,
+      "q3": 80.2925,
+      "iqr": 12.4475,
+      "skewness": -0.1223,
+      "kurtosis_excess": 0.0314,
+      "cv_percent": 12.729
+    },
+    "average_score": {
+      "n": 240,
+      "mean": 74.8889,
+      "median": 75.12,
+      "mode": 66.63,
+      "std_sample": 8.354,
+      "std_population": 8.3366,
+      "variance_sample": 69.7892,
+      "min": 53.56,
+      "max": 93.48,
+      "range": 39.92,
+      "q1": 69.7925,
+      "q3": 80.36,
+      "iqr": 10.5675,
+      "skewness": -0.1561,
+      "kurtosis_excess": -0.3169,
+      "cv_percent": 11.1552
+    }
+  },
+  "student_mean_ci95": {
+    "study_hours_per_week": [
+      5.7294,
+      6.2455
+    ],
+    "attendance_percent": [
+      79.7687,
+      82.2902
+    ],
+    "maths": [
+      77.8575,
+      80.6917
+    ],
+    "science": [
+      70.3137,
+      72.9371
+    ],
+    "english": [
+      72.573,
+      74.961
+    ],
+    "average_score": [
+      73.8266,
+      75.9512
+    ]
+  },
+  "grade_counts": {
+    "D": 3,
+    "C": 62,
+    "B": 143,
+    "A": 32
+  },
+  "group_counts": {
+    "A": 123,
+    "B": 117
+  },
+  "satisfaction_counts": {
+    "1": 2,
+    "2": 30,
+    "3": 67,
+    "4": 110,
+    "5": 31
+  },
+  "data_quality": {
+    "rows": 240,
+    "columns": 10,
+    "missing_cells": 0,
+    "duplicate_student_ids": 0,
+    "maths_out_of_range": 0
+  },
+  "outliers_average_score_iqr": {
+    "lower_fence": 53.9412,
+    "upper_fence": 96.2113,
+    "count": 1
+  },
+  "pearson_correlation": {
+    "study_hours_per_week": {
+      "study_hours_per_week": 1.0,
+      "attendance_percent": -0.0382,
+      "maths": 0.7289,
+      "science": 0.633,
+      "english": 0.4422
+    },
+    "attendance_percent": {
+      "study_hours_per_week": -0.0382,
+      "attendance_percent": 1.0,
+      "maths": 0.1695,
+      "science": 0.1047,
+      "english": 0.0319
+    },
+    "maths": {
+      "study_hours_per_week": 0.7289,
+      "attendance_percent": 0.1695,
+      "maths": 1.0,
+      "science": 0.8389,
+      "english": 0.3068
+    },
+    "science": {
+      "study_hours_per_week": 0.633,
+      "attendance_percent": 0.1047,
+      "maths": 0.8389,
+      "science": 1.0,
+      "english": 0.2696
+    },
+    "english": {
+      "study_hours_per_week": 0.4422,
+      "attendance_percent": 0.0319,
+      "maths": 0.3068,
+      "science": 0.2696,
+      "english": 1.0
+    }
+  },
+  "spearman_correlation": {
+    "study_hours_per_week": {
+      "study_hours_per_week": 1.0,
+      "attendance_percent": -0.0321,
+      "maths": 0.705,
+      "science": 0.6139,
+      "english": 0.4243
+    },
+    "attendance_percent": {
+      "study_hours_per_week": -0.0321,
+      "attendance_percent": 1.0,
+      "maths": 0.1787,
+      "science": 0.1097,
+      "english": 0.0573
+    },
+    "maths": {
+      "study_hours_per_week": 0.705,
+      "attendance_percent": 0.1787,
+      "maths": 1.0,
+      "science": 0.8204,
+      "english": 0.3395
+    },
+    "science": {
+      "study_hours_per_week": 0.6139,
+      "attendance_percent": 0.1097,
+      "maths": 0.8204,
+      "science": 1.0,
+      "english": 0.2854
+    },
+    "english": {
+      "study_hours_per_week": 0.4243,
+      "attendance_percent": 0.0573,
+      "maths": 0.3395,
+      "science": 0.2854,
+      "english": 1.0
+    }
+  },
+  "study_hours_vs_maths": {
+    "pearson_r": 0.7289,
+    "r_squared": 0.5312,
+    "p_value": 4.913721794395311e-41
+  },
+  "regression_maths_on_study_hours": {
+    "slope": 4.0028,
+    "intercept": 55.3084,
+    "r_value": 0.7289,
+    "p_value": 4.913721794396134e-41,
+    "std_err_slope": 0.2437
+  },
+  "group_maths_comparison": {
+    "group_A": {
+      "n": 123,
+      "mean": 76.7339,
+      "std": 11.3622,
+      "ci95": [
+        74.7058,
+        78.762
+      ]
+    },
+    "group_B": {
+      "n": 117,
+      "mean": 81.9456,
+      "std": 10.2992,
+      "ci95": [
+        80.0598,
+        83.8315
+      ]
+    },
+    "mean_difference_B_minus_A": 5.2117,
+    "welch_t": 3.7263,
+    "welch_p": 0.00024290708185095993,
+    "student_t": 3.7171,
+    "student_p": 0.0002512422670962003,
+    "mann_whitney_U": 9115.0,
+    "mann_whitney_p": 0.00035748495006126824,
+    "cohens_d": 0.48,
+    "levene_p_equal_variance": 0.2536086466043729
+  },
+  "one_sample_maths_vs_70": {
+    "t": 12.8927,
+    "p_value": 3.1802519822997726e-29
+  },
+  "chi_square_grade_by_group": {
+    "table": {
+      "A": {
+        "D": 2,
+        "C": 38,
+        "B": 71,
+        "A": 12
+      },
+      "B": {
+        "D": 1,
+        "C": 24,
+        "B": 72,
+        "A": 20
+      }
+    },
+    "chi2": 5.355,
+    "dof": 3,
+    "p_value": 0.1475753896294331
+  },
+  "anova_maths_by_satisfaction": {
+    "F": 5.7048,
+    "p_value": 0.00021272897479628297,
+    "k_groups": 5
+  },
+  "normality_maths": {
+    "shapiro_W": 0.9845,
+    "shapiro_p": 0.010460377670824528,
+    "dagostino_statistic": 4.9808,
+    "dagostino_p": 0.08287654098451293
+  },
+  "normal_model_maths": {
+    "mu": 79.2746,
+    "sigma": 11.1444,
+    "p_score_above_85": 0.3037,
+    "p_score_below_55": 0.0147,
+    "empirical_share_above_85": 0.3083,
+    "empirical_share_below_55": 0.0292,
+    "z_of_90": 0.9624
+  },
+  "probability_examples": {
+    "binomial_p_at_least_8_of_10_pass_if_p_pass_0.8": 0.6778,
+    "poisson_p_exactly_3_queries_per_hour_lambda_2.5": 0.2138,
+    "poisson_p_more_than_5_lambda_2.5": 0.042
+  },
+  "bayes_screening_example": {
+    "prevalence": 0.01,
+    "sensitivity": 0.99,
+    "specificity": 0.95,
+    "p_disease_given_positive": 0.1667
+  },
+  "clt_demo": {
+    "population_mean": 9.99,
+    "population_std": 10.012,
+    "population_skewness": 2.018,
+    "by_sample_size": {
+      "2": {
+        "mean_of_sample_means": 10.0315,
+        "std_of_sample_means": 6.962,
+        "theoretical_sem": 7.0796,
+        "skewness_of_sample_means": 1.5978
+      },
+      "5": {
+        "mean_of_sample_means": 10.0889,
+        "std_of_sample_means": 4.5638,
+        "theoretical_sem": 4.4775,
+        "skewness_of_sample_means": 0.97
+      },
+      "30": {
+        "mean_of_sample_means": 10.0259,
+        "std_of_sample_means": 1.8197,
+        "theoretical_sem": 1.8279,
+        "skewness_of_sample_means": 0.4067
+      },
+      "100": {
+        "mean_of_sample_means": 9.9769,
+        "std_of_sample_means": 0.9776,
+        "theoretical_sem": 1.0012,
+        "skewness_of_sample_means": 0.1155
+      }
+    }
+  },
+  "bootstrap_mean_maths": {
+    "bootstrap_mean": 79.2826,
+    "bootstrap_se": 0.7184,
+    "percentile_ci95": [
+      77.892,
+      80.7136
+    ],
+    "t_ci95": [
+      77.8575,
+      80.6917
+    ]
+  },
+  "iris": {
+    "source": "Fisher (1936); UCI Machine Learning Repository, via scikit-learn load_iris",
+    "n": 150,
+    "species_counts": {
+      "setosa": 50,
+      "versicolor": 50,
+      "virginica": 50
+    },
+    "overall_descriptives": {
+      "sepal_length_cm": {
+        "n": 150,
+        "mean": 5.8433,
+        "median": 5.8,
+        "mode": 5.0,
+        "std_sample": 0.8281,
+        "std_population": 0.8253,
+        "variance_sample": 0.6857,
+        "min": 4.3,
+        "max": 7.9,
+        "range": 3.6,
+        "q1": 5.1,
+        "q3": 6.4,
+        "iqr": 1.3,
+        "skewness": 0.3149,
+        "kurtosis_excess": -0.5521,
+        "cv_percent": 14.1711
+      },
+      "sepal_width_cm": {
+        "n": 150,
+        "mean": 3.0573,
+        "median": 3.0,
+        "mode": 3.0,
+        "std_sample": 0.4359,
+        "std_population": 0.4344,
+        "variance_sample": 0.19,
+        "min": 2.0,
+        "max": 4.4,
+        "range": 2.4,
+        "q1": 2.8,
+        "q3": 3.3,
+        "iqr": 0.5,
+        "skewness": 0.319,
+        "kurtosis_excess": 0.2282,
+        "cv_percent": 14.2564
+      },
+      "petal_length_cm": {
+        "n": 150,
+        "mean": 3.758,
+        "median": 4.35,
+        "mode": 1.4,
+        "std_sample": 1.7653,
+        "std_population": 1.7594,
+        "variance_sample": 3.1163,
+        "min": 1.0,
+        "max": 6.9,
+        "range": 5.9,
+        "q1": 1.6,
+        "q3": 5.1,
+        "iqr": 3.5,
+        "skewness": -0.2749,
+        "kurtosis_excess": -1.4021,
+        "cv_percent": 46.9744
+      },
+      "petal_width_cm": {
+        "n": 150,
+        "mean": 1.1993,
+        "median": 1.3,
+        "mode": 0.2,
+        "std_sample": 0.7622,
+        "std_population": 0.7597,
+        "variance_sample": 0.581,
+        "min": 0.1,
+        "max": 2.5,
+        "range": 2.4,
+        "q1": 0.3,
+        "q3": 1.8,
+        "iqr": 1.5,
+        "skewness": -0.103,
+        "kurtosis_excess": -1.3406,
+        "cv_percent": 63.5551
+      }
+    },
+    "species_means": {
+      "setosa": {
+        "sepal_length_cm": 5.006,
+        "sepal_width_cm": 3.428,
+        "petal_length_cm": 1.462,
+        "petal_width_cm": 0.246
+      },
+      "versicolor": {
+        "sepal_length_cm": 5.936,
+        "sepal_width_cm": 2.77,
+        "petal_length_cm": 4.26,
+        "petal_width_cm": 1.326
+      },
+      "virginica": {
+        "sepal_length_cm": 6.588,
+        "sepal_width_cm": 2.974,
+        "petal_length_cm": 5.552,
+        "petal_width_cm": 2.026
+      }
+    },
+    "species_std": {
+      "setosa": {
+        "sepal_length_cm": 0.3525,
+        "sepal_width_cm": 0.3791,
+        "petal_length_cm": 0.1737,
+        "petal_width_cm": 0.1054
+      },
+      "versicolor": {
+        "sepal_length_cm": 0.5162,
+        "sepal_width_cm": 0.3138,
+        "petal_length_cm": 0.4699,
+        "petal_width_cm": 0.1978
+      },
+      "virginica": {
+        "sepal_length_cm": 0.6359,
+        "sepal_width_cm": 0.3225,
+        "petal_length_cm": 0.5519,
+        "petal_width_cm": 0.2747
+      }
+    },
+    "pearson_correlation": {
+      "sepal_length_cm": {
+        "sepal_length_cm": 1.0,
+        "sepal_width_cm": -0.1176,
+        "petal_length_cm": 0.8718,
+        "petal_width_cm": 0.8179
+      },
+      "sepal_width_cm": {
+        "sepal_length_cm": -0.1176,
+        "sepal_width_cm": 1.0,
+        "petal_length_cm": -0.4284,
+        "petal_width_cm": -0.3661
+      },
+      "petal_length_cm": {
+        "sepal_length_cm": 0.8718,
+        "sepal_width_cm": -0.4284,
+        "petal_length_cm": 1.0,
+        "petal_width_cm": 0.9629
+      },
+      "petal_width_cm": {
+        "sepal_length_cm": 0.8179,
+        "sepal_width_cm": -0.3661,
+        "petal_length_cm": 0.9629,
+        "petal_width_cm": 1.0
+      }
+    },
+    "petal_length_setosa_vs_versicolor": {
+      "setosa_mean": 1.462,
+      "versicolor_mean": 4.26,
+      "welch_t": 39.4927,
+      "p_value": 9.934432957587695e-46,
+      "cohens_d": 7.8985
+    },
+    "anova_petal_length_by_species": {
+      "F": 1180.1612,
+      "p_value": 2.8567766109615584e-91
+    }
+  }
+}

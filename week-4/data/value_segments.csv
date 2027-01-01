@@ -1,0 +1,5 @@
+value_segment,orders,revenue_inr,avg_order_value_inr,avg_discount_pct,order_share_pct,revenue_share_pct
+Budget (<3k),316,558294.88,1766.76,6.87,26.4,5.2
+Core (3-7k),326,1565705.77,4802.78,6.12,27.3,14.5
+Premium (7-12k),234,2184798.53,9336.75,5.98,19.6,20.2
+High-value (>12k),319,6522276.23,20446.01,5.47,26.7,60.2

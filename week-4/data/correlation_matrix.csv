@@ -1,0 +1,7 @@
+,quantity,unit_price_inr,discount_pct,revenue_inr,gross_inr,discount_value_inr
+quantity,1.0,0.049,-0.021,0.534,0.535,0.277
+unit_price_inr,0.049,1.0,0.002,0.788,0.792,0.441
+discount_pct,-0.021,0.002,1.0,-0.082,-0.007,0.618
+revenue_inr,0.534,0.788,-0.082,1.0,0.995,0.46
+gross_inr,0.535,0.792,-0.007,0.995,1.0,0.548
+discount_value_inr,0.277,0.441,0.618,0.46,0.548,1.0

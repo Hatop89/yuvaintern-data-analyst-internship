@@ -1,0 +1,9 @@
+channel,payment_method,orders,revenue_inr
+Online,UPI,339,3057174.41
+Online,Card,240,2065335.72
+Store,UPI,220,2051437.28
+Store,Card,130,1147859.82
+Online,Net Banking,85,855188.99
+Online,Cash,79,749660.69
+Store,Cash,56,542550.19
+Store,Net Banking,46,361868.31
